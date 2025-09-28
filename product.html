@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết sản phẩm</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container mt-5">
+    <div id="productCard" class="card p-4 shadow-sm"></div>
+  </div>
+
+  <script>
+    const products = {
+      /* 🌸 Hoa */
+      "hoa-hong": {
+        name: "Hoa hồng",
+        image: "picture/134189992.avif",
+        desc: "Hoa đẹp và thơm, đa dạng màu sắc, được ưa chuộng trên toàn thế giới.",
+        price: "120.000 VNĐ"
+      },
+      "huong-duong": {
+        name: "Hướng dương",
+        image: "picture/images (2).webp",
+        desc: "Hoa vàng rực rỡ, luôn hướng về mặt trời, mang ý nghĩa tích cực và lạc quan.",
+        price: "90.000 VNĐ"
+      },
+      "cam-tu-cau": {
+        name: "Cẩm tú cầu",
+        image: "picture/1_752878663.jpg",
+        desc: "Hoa nhiều cánh, đổi màu tùy theo độ pH của đất, thường trồng trang trí sân vườn.",
+        price: "150.000 VNĐ"
+      },
+
+      /* 🌱 Cây leo */
+      "hoa-giay": {
+        name: "Hoa giấy",
+        image: "picture/images (3).webp",
+        desc: "Cây leo với hoa rực rỡ, thường dùng làm giàn trang trí sân vườn.",
+        price: "80.000 VNĐ"
+      },
+      "bau": {
+        name: "Bầu",
+        image: "picture/images.webp",
+        desc: "Cây dây leo cho quả ăn được, thường dùng trong bữa ăn gia đình.",
+        price: "50.000 VNĐ"
+      },
+      "dau-biec": {
+        name: "Đậu biếc",
+        image: "picture/Nhung-tac-dung-bat-ngo-tu-hoa-dau-biec-1.jpg",
+        desc: "Hoa tím xanh đẹp mắt, thường dùng tạo màu tự nhiên cho thực phẩm.",
+        price: "70.000 VNĐ"
+      },
+
+      /* 🌳 Cây gỗ */
+      "xoai": {
+        name: "Xoài",
+        image: "picture/1-2-min.jpg",
+        desc: "Cây ăn quả nhiệt đới, quả ngọt, giàu vitamin, dễ trồng và cho năng suất cao.",
+        price: "300.000 VNĐ"
+      },
+      "soi": {
+        name: "Sồi",
+        image: "picture/annie-spratt-3T56ARBOH4-unsplash-scaled-e1651081215200.jpg",
+        desc: "Cây gỗ lớn, biểu tượng của sức mạnh, thường mọc ở vùng ôn đới.",
+        price: "500.000 VNĐ"
+      },
+      "tre": {
+        name: "Tre",
+        image: "picture/Starr_070906-8504_Bambusa_textilis.jpg",
+        desc: "Loài cây quen thuộc, thân rỗng, dùng làm vật liệu và có giá trị văn hóa Việt Nam.",
+        price: "200.000 VNĐ"
+      },
+
+      /* 🌵 Cây gai */
+      "xuong-rong": {
+        name: "Xương rồng",
+        image: "picture/Screen-Shot-2022-04-08-at-13-4-2761-7466-1649402347.png",
+        desc: "Cây mọng nước sống ở sa mạc, ít cần chăm sóc, mang vẻ đẹp độc đáo.",
+        price: "60.000 VNĐ"
+      },
+      "lo-hoi": {
+        name: "Lô hội",
+        image: "picture/aloe-vera-GettyImages-1473547826-Thumb.avif",
+        desc: "Cây mọng nước có tác dụng dưỡng da, làm đẹp và chữa bệnh.",
+        price: "70.000 VNĐ"
+      },
+      "atiso": {
+        name: "Atisô",
+        image: "picture/atiso-la-gi-cong-dung-va-cach-su-dung-atiso-202103091543455163.jpg",
+        desc: "Loài cây có gai, được dùng làm trà và thuốc bổ gan.",
+        price: "100.000 VNĐ"
+      },
+
+      /* 🌿 Gia vị */
+      "hung-que": {
+        name: "Húng quế",
+        image: "picture/images (1).webp",
+        desc: "Loại rau thơm phổ biến, dùng nhiều trong các món ăn Việt.",
+        price: "20.000 VNĐ"
+      },
+      "thi-la": {
+        name: "Thì là",
+        image: "picture/cay-thi-la1-1649416686797615226166.webp",
+        desc: "Gia vị có mùi thơm đặc trưng, hay dùng trong các món cá và hải sản.",
+        price: "25.000 VNĐ"
+      },
+      "huong-thao": {
+        name: "Hương thảo",
+        image: "picture/unnamed.jpg",
+        desc: "Cây gia vị phương Tây, thường dùng trong các món nướng và trang trí.",
+        price: "40.000 VNĐ"
+      },
+
+      /* 💧 Cây thủy sinh */
+      "sen": {
+        name: "Sen",
+        image: "picture/Sacred_lotus_Nelumbo_nucifera.jpg",
+        desc: "Loài hoa thủy sinh biểu tượng, có giá trị cao trong văn hóa và ẩm thực.",
+        price: "150.000 VNĐ"
+      },
+      "sung": {
+        name: "Súng",
+        image: "picture/19-1-1430811752510.webp",
+        desc: "Hoa thủy sinh đẹp, dễ trồng, thích hợp cho ao hồ và bể cảnh.",
+        price: "120.000 VNĐ"
+      },
+      "trau-ba-thuy-sinh": {
+        name: "Trầu bà thủy sinh",
+        image: "picture/trau-ba-thuy-sinh-2.jpg",
+        desc: "Cây thủy sinh phổ biến, dễ chăm, thường được bày trong nhà và văn phòng.",
+        price: "90.000 VNĐ"
+      },
+
+      /* 🌟 Cây đặc biệt */
+      "sen-da": {
+        name: "Sen đá",
+        image: "picture/sen-da-co-an-duoc-khong.jpg",
+        desc: "Cây mọng nước, chịu hạn tốt, thường dùng làm cây cảnh mini.",
+        price: "60.000 VNĐ"
+      },
+      "cha-la": {
+        name: "Chà là",
+        image: "picture/Palm_tree_wtih_Dates.JPG",
+        desc: "Cây nhiệt đới, quả ăn ngọt, chứa nhiều dinh dưỡng, được trồng nhiều ở Trung Đông.",
+        price: "350.000 VNĐ"
+      },
+      "van-tue": {
+        name: "Vạn tuế",
+        image: "picture/unnamed (1).jpg",
+        desc: "Loài cây cảnh lâu năm, thường trồng làm cảnh quan, mang ý nghĩa trường tồn.",
+        price: "400.000 VNĐ"
+      },
+      "snake-plant": {
+        name: "Snake Plant",
+        image: "picture/Snake+Plant.webp",
+        desc: "Cây lọc không khí hiệu quả, chịu được điều kiện khắc nghiệt.",
+        price: "100.000 VNĐ"
+      },
+      "lily-valley": {
+        name: "Lily of the Valley",
+        image: "picture/Vi7uHzJgpVQH9JkCQU5rMR.jpg",
+        desc: "Hoa nhỏ trắng muốt, có hương thơm ngọt ngào, mọc ở khí hậu mát lạnh.",
+        price: "180.000 VNĐ"
+      },
+      "thong": {
+        name: "Thông",
+        image: "picture/cay-thong.jpg",
+        desc: "Cây hạt trần, thân thẳng, có nhựa thơm, lá hình kim, tán lá hình tháp.",
+        price: "70.000 VNĐ"
+      },
+
+      /* 🪴 Gear: Chậu */
+      "chau-dat-nung": {
+        name: "Chậu đất nung",
+        image: "picture/73cb2c4574a6bef8e7b7.jpg",
+        desc: "Chậu truyền thống, thoát nước tốt, thích hợp cho cây cảnh nhỏ.",
+        price: "45.000 VNĐ"
+      },
+      "chau-nhua": {
+        name: "Chậu nhựa",
+        image: "picture/OIP.webp",
+        desc: "Nhẹ, rẻ, đa dạng kích thước và màu sắc, dễ di chuyển.",
+        price: "30.000 VNĐ"
+      },
+      "chau-su": {
+        name: "Chậu sứ",
+        image: "picture/d20685b3c02e1870413f.jpg",
+        desc: "Chậu đẹp, sang trọng, thích hợp cho cây trang trí trong nhà.",
+        price: "100.000 VNĐ"
+      },
+      "chau-xi-mang": {
+        name: "Chậu xi măng",
+        image: "picture/OIP (1).webp",
+        desc: "Bền, chắc chắn, thích hợp trồng cây to, dùng ngoài trời.",
+        price: "150.000 VNĐ"
+      },
+      "chau-tre-may": {
+        name: "Chậu tre mây",
+        image: "picture/1.png",
+        desc: "Chậu thủ công từ tre mây, nhẹ, thoáng khí, thân thiện môi trường.",
+        price: "60.000 VNĐ"
+      },
+      "chau-tu-tuoi": {
+        name: "Chậu tự tưới",
+        image: "picture/Chau-tu-tuoi-de-ban-03.jpg",
+        desc: "Thiết kế hiện đại, có hệ thống cấp nước tự động, tiện lợi.",
+        price: "200.000 VNĐ"
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+    const container = document.getElementById("productCard");
+
+    if (products[id]) {
+      const p = products[id];
+      container.innerHTML = `
+        <img src="${p.image}" class="img-fluid mb-3" alt="${p.name}">
+        <h2>${p.name}</h2>
+        <p class="text-muted">${p.desc}</p>
+        <h4 class="text-success">Giá: ${p.price}</h4>
+        <button class="btn btn-success mt-3">Thêm vào giỏ hàng</button>
+        <a href="home2.html?section=seed" class="btn btn-secondary mt-3">Quay lại</a>
+      `;
+    } else {
+      container.innerHTML = `<p class="text-danger">Không tìm thấy sản phẩm!</p>`;
+    }
+  </script>
+</body>
+</html>

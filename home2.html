@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Gardening</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #ccffcc; }
+    .navbar { background-color: #67ff80; font-family: 'Times New Roman', serif; }
+    .navbar-brand { font-weight: bold; font-size: 22px; }
+    .nav-link { font-weight: bold; cursor: pointer; }
+    .navbar-text-right { font-family: 'Times New Roman', serif; font-size: 20px; font-weight: bold; margin-right: 20px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+      <a class="navbar-brand ms-3" href="#">Seed</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" id="navHome">Home</a></li>
+          <li class="nav-item"><a class="nav-link" id="navSeed">Seed</a></li>
+          <!-- Dropdown Gear -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navGear" role="button" data-bs-toggle="dropdown">
+              Gear
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" id="navPot" href="#">Chậu cây</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="https://sfarm.vn/trong-va-cham-soc-cac-loai-cay-tot-khoe-ttcq12/" target="_blank">Kiến thức trồng cây</a></li>
+        </ul>
+        <span class="navbar-text-right">My Gardening 🌿</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="container mt-5 text-center">
+    <h1>Welcome to My Gardening 🌿</h1>
+    <p class="lead">Khám phá thế giới các loài cây cùng chúng tôi!</p>
+
+    <div class="row g-4 mt-4">
+      <div class="col-md-4">
+        <a href="product.html?id=hoa-hong" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/134189992.avif" class="card-img-top" alt="Hoa hồng">
+            <div class="card-body text-center">
+              <h5 class="card-title">Hoa hồng</h5>
+              <p class="card-text">Loài hoa biểu tượng của tình yêu, thường được trồng làm cảnh và cắt cành.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=sen-da" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/sen-da-co-an-duoc-khong.jpg" class="card-img-top" alt="Sen đá">
+            <div class="card-body text-center">
+              <h5 class="card-title">Sen đá</h5>
+              <p class="card-text">Cây mọng nước nhỏ nhắn, dễ chăm sóc, rất được ưa chuộng làm cây cảnh mini.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=huong-duong" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/images (2).webp" class="card-img-top" alt="Hướng dương">
+            <div class="card-body text-center">
+              <h5 class="card-title">Hướng dương</h5>
+              <p class="card-text">Hoa vàng rực rỡ, luôn hướng về mặt trời, mang ý nghĩa tích cực và lạc quan.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <button class="btn btn-success mt-4" id="goSeed">Xem Seed</button>
+  </section>
+
+
+  <!-- SEED -->
+  <section id="seed" class="container mt-5 hidden">
+    <h1 class="text-center mb-4">🌱 Seed Section</h1>
+
+    <!-- 1. Cây leo -->
+    <h2 class="mt-5 text-center">🌱 Cây leo</h2>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <a href="product.html?id=hoa-giay" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/images (3).webp" class="card-img-top" alt="Hoa giấy">
+            <div class="card-body text-center">
+              <h5 class="card-title">Hoa giấy</h5>
+              <p class="card-text">Cây leo với hoa rực rỡ, thường dùng làm giàn trang trí sân vườn.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=bau" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/images.webp" class="card-img-top" alt="Bầu">
+            <div class="card-body text-center">
+              <h5 class="card-title">Bầu</h5>
+              <p class="card-text">Cây dây leo cho quả ăn được, thường dùng trong bữa ăn gia đình.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=dau-biec" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/Nhung-tac-dung-bat-ngo-tu-hoa-dau-biec-1.jpg" class="card-img-top" alt="Đậu biếc">
+            <div class="card-body text-center">
+              <h5 class="card-title">Đậu biếc</h5>
+              <p class="card-text">Hoa tím xanh đẹp mắt, thường dùng tạo màu tự nhiên cho thực phẩm.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 2. Cây gỗ -->
+    <h2 class="mt-5 text-center">🌳 Cây gỗ</h2>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <a href="product.html?id=xoai" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/1-2-min.jpg" class="card-img-top" alt="Xoài">
+            <div class="card-body text-center">
+              <h5 class="card-title">Xoài</h5>
+              <p class="card-text">Cây ăn quả nhiệt đới, quả ngọt, giàu vitamin, dễ trồng và cho năng suất cao.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=soi" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/annie-spratt-3T56ARBOH4-unsplash-scaled-e1651081215200.jpg" class="card-img-top" alt="Sồi">
+            <div class="card-body text-center">
+              <h5 class="card-title">Sồi</h5>
+              <p class="card-text">Cây gỗ lớn, biểu tượng của sức mạnh, thường mọc ở vùng ôn đới.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=tre" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/Starr_070906-8504_Bambusa_textilis.jpg" class="card-img-top" alt="Tre">
+            <div class="card-body text-center">
+              <h5 class="card-title">Tre</h5>
+              <p class="card-text">Loài cây quen thuộc, thân rỗng, dùng làm vật liệu và có giá trị văn hóa Việt Nam.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 3. Cây gai -->
+    <h2 class="mt-5 text-center">🌵 Cây gai</h2>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <a href="product.html?id=xuong-rong" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/Screen-Shot-2022-04-08-at-13-4-2761-7466-1649402347.png" class="card-img-top" alt="Xương rồng">
+            <div class="card-body text-center">
+              <h5 class="card-title">Xương rồng</h5>
+              <p class="card-text">Cây mọng nước sống ở sa mạc, ít cần chăm sóc, mang vẻ đẹp độc đáo.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=lo-hoi" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/aloe-vera-GettyImages-1473547826-Thumb.avif" class="card-img-top" alt="Lô hội">
+            <div class="card-body text-center">
+              <h5 class="card-title">Lô hội</h5>
+              <p class="card-text">Cây mọng nước có tác dụng dưỡng da, làm đẹp và chữa bệnh.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=atiso" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/atiso-la-gi-cong-dung-va-cach-su-dung-atiso-202103091543455163.jpg" class="card-img-top" alt="Atisô">
+            <div class="card-body text-center">
+              <h5 class="card-title">Atisô</h5>
+              <p class="card-text">Loài cây có gai, được dùng làm trà và thuốc bổ gan.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 4. Hoa -->
+    <h2 class="mt-5 text-center">🌸 Hoa</h2>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <a href="product.html?id=hoa-hong" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/134189992.avif" class="card-img-top" alt="Hoa hồng">
+            <div class="card-body text-center">
+              <h5 class="card-title">Hoa hồng</h5>
+              <p class="card-text">Hoa đẹp và thơm, đa dạng màu sắc, được ưa chuộng trên toàn thế giới.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=huong-duong" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/images (2).webp" class="card-img-top" alt="Hướng dương">
+            <div class="card-body text-center">
+              <h5 class="card-title">Hướng dương</h5>
+              <p class="card-text">Hoa vàng lớn, biểu tượng của sức sống và hy vọng.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=cam-tu-cau" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/1_752878663.jpg" class="card-img-top" alt="Cẩm tú cầu">
+            <div class="card-body text-center">
+              <h5 class="card-title">Cẩm tú cầu</h5>
+              <p class="card-text">Hoa nhiều cánh, đổi màu tùy theo độ pH của đất, thường trồng trang trí sân vườn.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 5. Gia vị -->
+    <h2 class="mt-5 text-center">🌿 Gia vị</h2>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <a href="product.html?id=hung-que" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/images (1).webp" class="card-img-top" alt="Húng quế">
+            <div class="card-body text-center">
+              <h5 class="card-title">Húng quế</h5>
+              <p class="card-text">Loại rau thơm phổ biến, dùng nhiều trong các món ăn Việt.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=thi-la" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/cay-thi-la1-1649416686797615226166.webp" class="card-img-top" alt="Thì là">
+            <div class="card-body text-center">
+              <h5 class="card-title">Thì là</h5>
+              <p class="card-text">Gia vị có mùi thơm đặc trưng, hay dùng trong các món cá và hải sản.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=huong-thao" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/unnamed.jpg" class="card-img-top" alt="Hương thảo">
+            <div class="card-body text-center">
+              <h5 class="card-title">Hương thảo</h5>
+              <p class="card-text">Cây gia vị phương Tây, thường dùng trong các món nướng và trang trí.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 6. Cây thủy sinh -->
+    <h2 class="mt-5 text-center">🌱💧 Cây thủy sinh</h2>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <a href="product.html?id=sen" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/Sacred_lotus_Nelumbo_nucifera.jpg" class="card-img-top" alt="Sen">
+            <div class="card-body text-center">
+              <h5 class="card-title">Sen</h5>
+              <p class="card-text">Loài hoa thủy sinh biểu tượng, có giá trị cao trong văn hóa và ẩm thực.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=sung" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/19-1-1430811752510.webp" class="card-img-top" alt="Súng">
+            <div class="card-body text-center">
+              <h5 class="card-title">Súng</h5>
+              <p class="card-text">Hoa thủy sinh đẹp, dễ trồng, thích hợp cho ao hồ và bể cảnh.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=trau-ba-thuy-sinh" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/trau-ba-thuy-sinh-2.jpg" class="card-img-top" alt="Trầu bà thủy sinh">
+            <div class="card-body text-center">
+              <h5 class="card-title">Trầu bà thủy sinh</h5>
+              <p class="card-text">Cây thủy sinh phổ biến, dễ chăm, thường được bày trong nhà và văn phòng.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- 7. Cây đặc biệt -->
+    <h2 class="mt-5 text-center">🌟 Cây đặc biệt</h2>
+
+    <h3 class="mt-4 text-center">🌵 Cây chịu hạn</h3>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <a href="product.html?id=sen-da" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/sen-da-co-an-duoc-khong.jpg" class="card-img-top" alt="Sen đá">
+            <div class="card-body text-center">
+              <h5 class="card-title">Sen đá</h5>
+              <p class="card-text">Cây mọng nước, chịu hạn tốt, thường dùng làm cây cảnh mini.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=cha-la" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/Palm_tree_wtih_Dates.JPG" class="card-img-top" alt="Chà là">
+            <div class="card-body text-center">
+              <h5 class="card-title">Chà là</h5>
+              <p class="card-text">Cây nhiệt đới, quả ăn ngọt, chứa nhiều dinh dưỡng, được trồng nhiều ở Trung Đông.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=van-tue" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/unnamed (1).jpg" class="card-img-top" alt="Vạn tuế">
+            <div class="card-body text-center">
+              <h5 class="card-title">Vạn tuế</h5>
+              <p class="card-text">Loài cây cảnh lâu năm, thường trồng làm cảnh quan, mang ý nghĩa trường tồn.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <h3 class="mt-4 text-center">❄️ Cây khí hậu lạnh</h3>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <a href="product.html?id=snake-plant" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/Snake+Plant.webp" class="card-img-top" alt="Snake Plant">
+            <div class="card-body text-center">
+              <h5 class="card-title">Snake Plant</h5>
+              <p class="card-text">Cây lọc không khí hiệu quả, chịu được điều kiện khắc nghiệt.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=lily-valley" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/Vi7uHzJgpVQH9JkCQU5rMR.jpg" class="card-img-top" alt="Lily of the Valley">
+            <div class="card-body text-center">
+              <h5 class="card-title">Lily of the Valley</h5>
+              <p class="card-text">Hoa nhỏ trắng muốt, có hương thơm ngọt ngào, mọc ở khí hậu mát lạnh.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=thong" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/cay-thong.jpg" class="card-img-top" alt="Rêu băng">
+            <div class="card-body text-center">
+              <h5 class="card-title">Thông</h5>
+              <p class="card-text">Cây hạt trần, thân thẳng, có nhựa thơm, lá hình kim, tán lá hình tháp.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+  </section>
+
+  <!-- GEAR: Chậu cây -->
+  <section id="gear-pot" class="container mt-5 hidden">
+    <h1 class="text-center mb-4">🪴 Chậu cây</h1>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <a href="product.html?id=chau-dat-nung" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/73cb2c4574a6bef8e7b7.jpg" class="card-img-top" alt="Chậu đất nung">
+            <div class="card-body text-center">
+              <h5 class="card-title">Chậu đất nung</h5>
+              <p class="card-text">Chậu truyền thống, thoát nước tốt, thích hợp cho cây cảnh nhỏ.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=chau-nhua" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/OIP.webp" class="card-img-top" alt="Chậu nhựa">
+            <div class="card-body text-center">
+              <h5 class="card-title">Chậu nhựa</h5>
+              <p class="card-text">Nhẹ, rẻ, đa dạng kích thước và màu sắc, dễ di chuyển.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=chau-su" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/d20685b3c02e1870413f.jpg" class="card-img-top" alt="Chậu sứ">
+            <div class="card-body text-center">
+              <h5 class="card-title">Chậu sứ</h5>
+              <p class="card-text">Chậu đẹp, sang trọng, thích hợp cho cây trang trí trong nhà.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=chau-xi-mang" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/OIP (1).webp" class="card-img-top" alt="Chậu xi măng">
+            <div class="card-body text-center">
+              <h5 class="card-title">Chậu xi măng</h5>
+              <p class="card-text">Bền, chắc chắn, thích hợp trồng cây to, dùng ngoài trời.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=chau-tre-may" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/1.png" class="card-img-top" alt="Chậu tre mây">
+            <div class="card-body text-center">
+              <h5 class="card-title">Chậu tre mây</h5>
+              <p class="card-text">Chậu thủ công từ tre mây, nhẹ, thoáng khí, thân thiện môi trường.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="product.html?id=chau-tu-tuoi" class="text-decoration-none text-dark">
+          <div class="card h-100 shadow-sm">
+            <img src="picture/Chau-tu-tuoi-de-ban-03.jpg" class="card-img-top" alt="Chậu tự tưới">
+            <div class="card-body text-center">
+              <h5 class="card-title">Chậu tự tưới</h5>
+              <p class="card-text">Thiết kế hiện đại, có hệ thống cấp nước tự động, tiện lợi.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const navHome = document.getElementById("navHome");
+    const navSeed = document.getElementById("navSeed");
+    const navPot = document.getElementById("navPot");
+    const goSeed = document.getElementById("goSeed");
+    const homeSection = document.getElementById("home");
+    const seedSection = document.getElementById("seed");
+    const potSection = document.getElementById("gear-pot");
+
+    function showHome() {
+      homeSection.classList.remove("hidden");
+      seedSection.classList.add("hidden");
+      potSection.classList.add("hidden");
+      navHome.classList.add("active");
+      navSeed.classList.remove("active");
+    }
+
+    function showSeed() {
+      seedSection.classList.remove("hidden");
+      homeSection.classList.add("hidden");
+      potSection.classList.add("hidden");
+      navSeed.classList.add("active");
+      navHome.classList.remove("active");
+    }
+
+    function showPot() {
+      potSection.classList.remove("hidden");
+      homeSection.classList.add("hidden");
+      seedSection.classList.add("hidden");
+      navHome.classList.remove("active");
+      navSeed.classList.remove("active");
+    }
+
+    navHome.addEventListener("click", showHome);
+    navSeed.addEventListener("click", showSeed);
+    navPot.addEventListener("click", (e) => {
+      e.preventDefault();
+      showPot();
+    });
+    goSeed.addEventListener("click", showSeed);
+
+    // Kiểm tra URL param
+    window.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("section") === "seed") {
+        showSeed();
+      } else if (params.get("section") === "pot") {
+        showPot();
+      } else {
+        showHome();
+      }
+    });
+  </script>
+</body>
+</html>
